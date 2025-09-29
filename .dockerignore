@@ -1,0 +1,16 @@
+# Ignore large directories and files that don't need to be in Docker context
+node_modules/
+.git/
+.vscode/
+backups/
+exports/
+mysql/
+scripts/
+*.md
+.env*
+.gitignore
+ap-south-1-key-pair.pem
+uploads.ini
+docker-compose.yml
+
+# Keep only what we need: wordpress/ and Dockerfile
